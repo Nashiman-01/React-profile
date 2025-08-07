@@ -14,11 +14,13 @@ function App() {
      <div style={{display:'flex'}}>
       <Card name="Nasheeman" role="Frontend Developer" />
       <Card name="Husna" role="Frontend Developer" />
-      <Card name="Imdad" role="Wordpress" />
+      </div>
+      
+      <div style={{display:'flex'}}><Card name="Imdad" role="Wordpress" />
       <Card name="Saima" role="Frontend Developer" />
       </div>
       <Counter />
-      <div style={{border:'2px solid black', margin:'40px'}}>
+      <div style={{border:'2px solid black',boxShadow:'3px 6px 10px gray',borderRadius:'8px', margin:'40px'}}>
                     <h3 style={{textAlign:'left', color:'darkgreen'}}>Task #4</h3>
       <Head name="Nashiman Mahak" title="BSCS student at University of Chitral | Frontend Developer " />
       <Skills Bio={me} skills={myskills} />
